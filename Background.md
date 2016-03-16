@@ -1,0 +1,2 @@
+##Background:
+The game is historically placed in 492.d.c and has certain aspects of fantasy, as the appearance of magical affairs. The main character is a knight who has lost in a district of thieves chasing a boy from the city who stole his sword. The kinght is from a far village called Gandar and the city where is actually lost is called Bloody Sword. The knight will have to find the young thief and get his sword back.Only then will be able to return to his village.
