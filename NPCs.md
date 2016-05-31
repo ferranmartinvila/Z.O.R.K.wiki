@@ -14,3 +14,5 @@ his husband.
 Soldier: One of the bests soldiers of the country that defends the Jack's little palace following
 orders from the king. He is always at the lobby.
 
+![NPCs Graph](https://github.com/ferranmartinvila/Z.O.R.K/blob/master/npc_graph.png)
+
