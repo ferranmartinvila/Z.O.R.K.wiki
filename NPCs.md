@@ -13,3 +13,4 @@ his husband.
 
 Soldier: One of the bests soldiers of the country that defends the Jack's little palace following
 orders from the king. He is always at the lobby.
+
